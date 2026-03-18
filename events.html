@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Events</title>
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js"></script>
+</head>
+<body>
+
+<h2>Event Handling</h2>
+
+<button id="clickBtn">Click Me</button>
+<input type="text" id="keyInput" placeholder="Type something">
+
+<form id="myForm">
+    <input type="text" required>
+    <button type="submit">Submit</button>
+</form>
+
+<script>
+$(document).ready(function(){
+
+    $("#clickBtn").click(function(){
+        alert("Clicked!");
+    });
+
+    $("#clickBtn").dblclick(function(){
+        alert("Double Clicked!");
+    });
+
+    $("#clickBtn").hover(function(){
+        console.log("Hovering");
+    });
+
+    $("#keyInput").keydown(function(){
+        console.log("Key Down");
+    });
+
+    $("#keyInput").keyup(function(){
+        console.log("Key Up");
+    });
+
+    $("#myForm").submit(function(e){
+        e.preventDefault();
+        alert("Form Submitted");
+    });
+
+});
+</script>
+
+</body>
+</html>

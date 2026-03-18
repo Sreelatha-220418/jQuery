@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Traversing</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<h2>DOM Traversing</h2>
+
+<ul id="list">
+    <li>Item 1</li>
+    <li>Item 2</li>
+    <li>Item 3</li>
+</ul>
+
+<button id="parentBtn">Parent</button>
+<button id="childrenBtn">Children</button>
+<button id="siblingsBtn">Siblings</button>
+
+<script>
+$(document).ready(function(){
+
+    $("#parentBtn").click(function(){
+        $("#list li").parent().css("background", "yellow");
+    });
+
+    $("#childrenBtn").click(function(){
+        $("#list").children().css("color", "blue");
+    });
+
+    $("#siblingsBtn").click(function(){
+        $("#list li:first").siblings().css("color", "red");
+    });
+
+});
+</script>
+
+</body>
+</html>

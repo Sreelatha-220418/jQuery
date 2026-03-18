@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Attributes</title>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+
+<h2>Attribute Methods</h2>
+
+<img id="img" src="c:\Users\sree913391\Documents\IMG_20250910_151614.jpg">
+
+
+<br><br>
+
+<input type="checkbox" id="check"> Accept<br><br>
+
+<input type="text" id="inputText" placeholder="Enter text">
+
+<br><br>
+
+<button id="changeImg">Change Image</button>
+<button id="disableCheck">Disable Checkbox</button>
+<button id="getValue">Get Input Value</button>
+
+<script>
+$(document).ready(function(){
+
+    $("#changeImg").click(function(){
+        $("#img").attr("src", "https://via.placeholder.com/200");
+    });
+
+    $("#disableCheck").click(function(){
+        $("#check").prop("disabled", true);
+    });
+
+    $("#getValue").click(function(){
+        alert($("#inputText").val());
+    });
+
+});
+</script>
+
+</body>
+</html
